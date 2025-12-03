@@ -1,0 +1,4 @@
+env/
+__pycache__/
+commit_generator.py
+gitc.py
